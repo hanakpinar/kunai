@@ -6,7 +6,7 @@
 
   <!-- Added to every project automatically -->
   <ItemGroup>
-    <GlobalPackageReference Include="Meziantou.Analyzer" Version="3.0.342" />
+    <GlobalPackageReference Include="Meziantou.Analyzer" Version="3.0.344" />
   </ItemGroup>
 
   <!-- Aspire (local orchestration) -->
